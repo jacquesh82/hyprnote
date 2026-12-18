@@ -6,6 +6,9 @@ resolver = "3"
 members = [
     "crates/hyprdesk-note",
     "crates/hyprdesk-theme-client",
+    "crates/hyprnote-plugin",
+    "crates/hyprdesk-files",
+    "crates/hyprdesk-dnd",
 ]
 default-members = ["crates/hyprdesk-note"]
 
@@ -14,6 +17,8 @@ default-members = ["crates/hyprdesk-note"]
 iced_wgpu = { path = "vendor/iced_wgpu" }
 iced_graphics = { path = "vendor/iced_graphics" }
 iced_tiny_skia = { path = "vendor/iced_tiny_skia" }
+smithay-clipboard = { path = "vendor/smithay-clipboard" }
+iced_winit = { path = "vendor/iced_winit" }
 
 [profile.release]
 strip = "symbols"
