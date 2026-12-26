@@ -1526,6 +1526,7 @@ version = "0.1.0"
 dependencies = [
  "hyprdesk-dnd",
  "hyprdesk-files",
+ "hyprdesk-selection",
  "hyprdesk-theme-client",
  "hyprnote-plugin",
  "iced",
@@ -1539,6 +1540,14 @@ dependencies = [
  "tempfile",
  "tokio",
  "trash",
+]
+
+[[package]]
+name = "hyprdesk-selection"
+version = "0.1.0"
+dependencies = [
+ "iced",
+ "iced_core",
 ]
 
 [[package]]

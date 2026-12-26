@@ -7,6 +7,7 @@ members = [
     "crates/hyprdesk-note",
     "crates/hyprdesk-theme-client",
     "crates/hyprnote-plugin",
+    "crates/hyprdesk-selection",
     "crates/hyprdesk-files",
     "crates/hyprdesk-dnd",
 ]
