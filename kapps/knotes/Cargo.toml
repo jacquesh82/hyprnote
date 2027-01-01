@@ -36,7 +36,7 @@ ui = [
 
 [dependencies]
 # Hyprland ou Kinesis : la session, son hyprctl, le bureau qui tourne.
-hyprdesk-compositeur = { path = "../hyprdesk-compositeur" }
+hyprdesk-compositeur = { path = "../../crates/hyprdesk-compositeur" }
 libc = "0.2"
 # Gros fichiers (MLG-711) : sauts de ligne et recherche en flux.
 memchr = "2"
@@ -47,16 +47,16 @@ serde_json = "1"
 tempfile = "3"
 # Corbeille freedesktop, comme HyprFiles.
 trash = "5.4"
-kthemes = { path = "../kthemes", optional = true }
+kthemes = { path = "../../crates/kthemes", optional = true }
 # Plugins Lua (MLG-713) : l'application seulement, la bibliothèque reste sans Lua.
-hyprnote-plugin = { path = "../hyprnote-plugin", optional = true }
+hyprnote-plugin = { path = "../../crates/hyprnote-plugin", optional = true }
 # Sélection dans l'aperçu (MLG-740), commune avec la conversation de LYRA.
-hyprdesk-selection = { path = "../hyprdesk-selection", optional = true }
+hyprdesk-selection = { path = "../../crates/hyprdesk-selection", optional = true }
 iced = { version = "0.14", features = ["advanced", "markdown", "tokio", "svg", "image"], optional = true }
 # Explorateur (MLG-720) : icônes de fichiers de HyprFiles, et son glisser
 # Wayland (MLG-722).
-hyprdesk-files = { path = "../hyprdesk-files", features = ["theme"], optional = true }
-hyprdesk-dnd = { path = "../hyprdesk-dnd", optional = true }
+hyprdesk-files = { path = "../../crates/hyprdesk-files", features = ["theme"], optional = true }
+hyprdesk-dnd = { path = "../../crates/hyprdesk-dnd", optional = true }
 # L'éditeur copié d'iced (src/ui/editeur.rs) : iced_core pour ses types,
 # iced_graphics (vendor/) pour lire les lignes visibles de son tampon.
 iced_core = { version = "0.14", optional = true }

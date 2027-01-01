@@ -4,7 +4,7 @@
 [workspace]
 resolver = "3"
 members = [
-    "crates/hyprdesk-note",
+    "kapps/knotes",
     "crates/hyprdesk-compositeur",
     "crates/kthemes",
     "crates/hyprnote-plugin",
@@ -12,7 +12,7 @@ members = [
     "crates/hyprdesk-files",
     "crates/hyprdesk-dnd",
 ]
-default-members = ["crates/hyprdesk-note"]
+default-members = ["kapps/knotes"]
 
 # Correctifs d'iced repris de hyprdesk (vendor/*/HYPRDESK.md).
 [patch.crates-io]
