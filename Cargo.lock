@@ -1519,7 +1519,7 @@ version = "0.1.0"
 dependencies = [
  "freedesktop-icons",
  "hyprdesk-compositeur",
- "hyprdesk-theme-client",
+ "kthemes",
  "serde",
  "serde_json",
  "tempfile",
@@ -1533,11 +1533,11 @@ dependencies = [
  "hyprdesk-dnd",
  "hyprdesk-files",
  "hyprdesk-selection",
- "hyprdesk-theme-client",
  "hyprnote-plugin",
  "iced",
  "iced_core",
  "iced_graphics",
+ "kthemes",
  "libc",
  "memchr",
  "pulldown-cmark",
@@ -1554,17 +1554,6 @@ version = "0.1.0"
 dependencies = [
  "iced",
  "iced_core",
-]
-
-[[package]]
-name = "hyprdesk-theme-client"
-version = "0.1.0"
-dependencies = [
- "notify",
- "serde",
- "serde_json",
- "tempfile",
- "thiserror 2.0.21",
 ]
 
 [[package]]
@@ -2031,6 +2020,17 @@ checksum = "07293a4e297ac234359b510362495713f75ea345d5307140414f20c69ffeb087"
 dependencies = [
  "bitflags 2.13.2",
  "libc",
+]
+
+[[package]]
+name = "kthemes"
+version = "0.1.0"
+dependencies = [
+ "notify",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "thiserror 2.0.21",
 ]
 
 [[package]]

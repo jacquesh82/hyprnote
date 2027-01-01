@@ -6,7 +6,7 @@ resolver = "3"
 members = [
     "crates/hyprdesk-note",
     "crates/hyprdesk-compositeur",
-    "crates/hyprdesk-theme-client",
+    "crates/kthemes",
     "crates/hyprnote-plugin",
     "crates/hyprdesk-selection",
     "crates/hyprdesk-files",
